@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comparativa colonial - OpenLayers</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@10.6.1/ol.css">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar__header">
+        <span class="eyebrow">OpenLayers · comparativa territorial</span>
+        <h1>Hasta Regia y Pax Iulia</h1>
+        <p>
+          Visor comparativo de dos territorios coloniales del suroeste de la Península Ibérica.
+          El mapa muestra una propuesta de modelado espacial con cabeceras urbanas, polígonos de
+          territorio, vías principales de comunicación y enclaves periféricos interpretativos.
+        </p>
+      </div>
+
+      <section class="sidebar__section">
+        <div class="section-title-row">
+          <h2>Territorios</h2>
+          <button id="btn-reset" class="ghost-button" type="button">Vista general</button>
+        </div>
+        <div id="territories-list" class="routes-list"></div>
+      </section>
+
+      <section class="sidebar__section">
+        <h2>Ficha territorial</h2>
+        <div id="territory-details" class="muted">Seleccione un territorio.</div>
+      </section>
+
+      <section class="sidebar__section">
+        <h2>Leyenda</h2>
+        <div class="legend-grid">
+          <div class="legend-item"><span class="legend-swatch legend-swatch--polygon"></span> Ámbito territorial propuesto</div>
+          <div class="legend-item"><span class="legend-swatch legend-swatch--road"></span> Vía principal de comunicación</div>
+          <div class="legend-item"><span class="legend-swatch legend-swatch--city"></span> Cabecera urbana</div>
+          <div class="legend-item"><span class="legend-swatch legend-swatch--site"></span> Enclave periférico</div>
+        </div>
+        <p class="note">
+          La capa está planteada como modelo interpretativo de trabajo. Las cabeceras urbanas se apoyan en
+          la localización actual de Mesas de Asta / Asta Regia y Beja / Pax Iulia, mientras que los enclaves
+          periféricos se presentan como ejemplos sintéticos de análisis espacial.
+        </p>
+      </section>
+    </aside>
+
+    <main class="map-layout">
+      <div id="map"></div>
+      <div id="popup" class="ol-popup">
+        <a href="#" id="popup-closer" class="ol-popup-closer"></a>
+        <div id="popup-content"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/ol@10.6.1/dist/ol.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
